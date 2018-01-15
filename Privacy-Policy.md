@@ -22,3 +22,5 @@ Allow access to read or write to your external storage. This permission is only 
 [Yahoo Weather](https://policies.yahoo.com/us/en/yahoo/privacy/index.htm)
 
 [WeatherUnderground](http://www.wunderground.com/members/tos.asp#privacy)
+
+[OpenWeatherMap](https://openweathermap.org/privacy-policy)
