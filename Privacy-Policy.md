@@ -14,13 +14,14 @@ Allows connection to the internet. This permission is used to connect to the int
 ### Location
 Allows access to approximate (network-based) or precise (GPS) location. This permission is used, only when allowed, to query weather data for your location. Your location is only queried through the selected weather providers API to retrieve weather data for your selected location. The privacy policy for all weather providers can be found below.
 
-### External Storage (Android)
-Allow access to read or write to your external storage. This permission is only used by the UniversalImageLoader library to cache images onto your external storage.
-
 # Weather Provider Privacy Policies
+
+[HERE](https://legal.here.com/privacy/policy)
 
 [Yahoo Weather](https://policies.yahoo.com/us/en/yahoo/privacy/index.htm)
 
 [WeatherUnderground](http://www.wunderground.com/members/tos.asp#privacy)
 
 [OpenWeatherMap](https://openweathermap.org/privacy-policy)
+
+[MET.no](https://www.met.no/en/About-us/privacy)
