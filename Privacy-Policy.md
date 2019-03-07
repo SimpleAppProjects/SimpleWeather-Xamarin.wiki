@@ -25,3 +25,5 @@ Allows access to approximate (network-based) or precise (GPS) location. This per
 [OpenWeatherMap](https://openweathermap.org/privacy-policy)
 
 [MET.no](https://www.met.no/en/About-us/privacy)
+
+[LocationIQ](https://locationiq.com/privacy)
