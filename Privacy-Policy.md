@@ -29,3 +29,5 @@ Allows access to approximate (network-based) or precise (GPS) location. This per
 [LocationIQ](https://locationiq.com/privacy)
 
 [Bing Maps](https://privacy.microsoft.com/en-us/privacystatement)
+
+[National Weather Service (NOAA)](https://www.weather.gov/privacy)
